@@ -44,37 +44,43 @@ Ernst Mach made a rather wonderful self-portrait, which I wrote about some years
    caption="Ernst Mach’s Self-Portrait (1886)."
    width="1178" height="1335" %}
 
-It is a simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
+It is a wonderfully simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
 
 Consciousness is rather like a screen upon which the entirety of my world is projected. I can close my eyes and bring to mind the face of somebody I knew twenty years ago. I can picture a room in a house in which I once lived. I can imagine walking through a forest that has never existed. I can then open my eyes and find myself once again in the room in which I am sitting. Throughout this, there is a certain continuity. The contents change, but I have not ceased to be the one experiencing them.
 
 <img src="{{ '/assets/images/asterism1.png' | relative_url }}" alt="Asterism" style="display: block; margin: 20px auto; max-width: 85px; height: auto;">
 
-What interests me is the possibility of changing the machinery underpinning this experience incrementally. Suppose that, over many years, biological components were gradually augmented or replaced by nonbiological equivalents, preserving their relevant functions and relationships. Eventually, none of the original biological machinery might remain, although the existing system had continued operating throughout.
+What interests me is whether the machinery underpinning this experience could be changed a little at a time. Suppose that, over many years, biological components were gradually augmented or replaced by nonbiological equivalents, without disrupting what they do or how they work together. By the end, none of the original biological machinery might remain, yet the system would never have stopped operating.
 
-David Chalmers explores this possibility in 'The Singularity: A Philosophical Analysis' (2010).<a href="#source-2" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no2.png' | relative_url }}" alt="Footnote 2" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> It is an attractive proposition because it avoids the troubling image of one's consciousness somehow having to leap from one physical substrate to another. But we do not yet know whether such a process would preserve the experiencing subject. Its apparent continuity would need to be more than a convincing performance.
+David Chalmers explores this possibility in 'The Singularity: A Philosophical Analysis' (2010).<a href="#source-2" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no2.png' | relative_url }}" alt="Footnote 2" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> It is an attractive proposition because it avoids the troubling image of one's consciousness somehow having to leap from one physical substrate to another. But we do not yet know whether such a process would preserve the experiencing subject. I would need to know that I had survived, however convincing the result appeared.
 
-Nor do I mean unceasing wakefulness. I regard myself as surviving sleep even when I remember no experience of it. What matters to me is the continued existence of that which gives rise to my particular line of subjective experience, although precisely how to establish its persistence remains unresolved.
+Nor do I mean unceasing wakefulness. I take it that I survive sleep, even when I remember nothing of it. What matters to me is the continued existence of that which gives rise to my particular line of subjective experience, though I do not know how we would establish that.
 
-Nevertheless, assuming these problems are surmountable, what follows strikes me as considerably more interesting than the question of immortality itself.
+If we could overcome these difficulties, what follows strikes me as considerably more interesting than the question of immortality itself.
 
 ### The Landscape of Experience
 
-A good deal of the work I did for my master's dissertation concerned temporality, particularly in the writings of Henri Bergson, Marcel Proust, and Carl Jung. What fascinated me about Proust was the manner in which the past could reassert itself with such immediacy that the ordinary linearity of time seemed momentarily to give way.<a href="#source-3" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no3.png' | relative_url }}" alt="Footnote 3" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a>
+A good deal of the work I did for my master's dissertation concerned temporality, particularly in the writings of Henri Bergson, Marcel Proust, and Carl Jung. What fascinated me about Proust was how the past could reassert itself with such immediacy that the ordinary linearity of time seemed momentarily to give way.<a href="#source-3" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no3.png' | relative_url }}" alt="Footnote 3" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a>
 
-We are all familiar with this phenomenon to some degree. A particular smell, a piece of music, or the quality of the light at a certain time of day can quite unexpectedly bring about a felt change in one's consciousness. One finds oneself inhabiting, however fleetingly, some aspect of one's past. The past is experienced not merely as something about which one possesses information, but as something which, in an extraordinary sense, is once again present.
+We are all familiar with this phenomenon to some degree. A particular smell, a piece of music, or the quality of the light at a certain time of day can bring the past back with quite startling force. One finds oneself inhabiting, however fleetingly, some aspect of one's past. One is not simply remembering what happened. Something of that earlier life seems, quite extraordinarily, to be present again.
 
 Something I find especially enticing about a potentially digital existence is the prospect of roaming through the landscape of one's experience in a more expansive way.
 
 Imagine an increasingly comprehensive archive of one's life, coupled with the cognitive capacity to make use of it. I could return, a thousand years from now, to a summer's afternoon preserved in that archive. I could wander around the house, attend to some little detail of the wallpaper, hear the sounds emanating from the kitchen, and look out at a world which, in the ordinary historical sense, had long since ceased to exist.
 
+{% include post-lightbox-figure.html
+   src="/assets/images/alford-kitchen-circa-1996.jpg"
+   alt="A cream AGA range with a black stovepipe beside wooden kitchen cupboards and a worktop crowded with jars and baking ingredients."
+   caption="The kitchen in my childhood home in Alford, Scotland, circa 1996."
+   width="1515" height="1038" %}
+
 In what sense would it have ceased to exist?
 
-It would no longer exist in the particular physical configuration in which I first encountered it. I would not literally be returning to an earlier point in cosmic history. But it would once again be available to me experientially, perhaps with greater vividness than much of what I presently remember.
+It would no longer exist as it had when I first encountered it. I would not literally be returning to an earlier point in cosmic history. But I could experience it again, perhaps with greater vividness than much of what I presently remember.
 
-Such an archive could preserve only what had been recorded or retained. Where it filled gaps in my childhood memories, I would be encountering a reconstruction. Nevertheless, the prospect of preserving later experiences in this way is extraordinary enough.
+Such an archive could preserve only what had been recorded or retained. If it filled gaps in my childhood memories, those details would be reconstructions. Nevertheless, the prospect of preserving later experiences in this way is extraordinary enough.
 
-Proust's great literary endeavor was, in a certain sense, the recovery of lost time. How peculiar it would be to find ourselves in a position in which time need no longer be lost in quite the same way.
+Proust's great literary endeavor was, in a certain sense, the recovery of lost time. How peculiar it would be if time need no longer be lost in quite the same way.
 
 <img src="{{ '/assets/images/asterism2.png' | relative_url }}" alt="Asterism" style="display: block; margin: 20px auto; max-width: 85px; height: auto;">
 
@@ -90,7 +96,7 @@ I can imagine wanting to inhabit innumerable worlds, some of my own design, othe
 
 Why should the ability to do virtually anything entail a desire to do everything effortlessly?
 
-Part of what makes games enjoyable is the imposition of limitations upon oneself. One doesn't ordinarily begin with the intention of immediately procuring all the objects, circumventing all the obstacles, and bringing the game to an end. The limitations are constitutive of the experience one wishes to have.
+Part of what makes games enjoyable is the imposition of limitations upon oneself. One doesn't ordinarily begin a game hoping to acquire everything at once, bypass every difficulty, and finish as quickly as possible. The limitations are part of what one went there for.
 
 In a sufficiently expansive existence, even necessity itself might become something one could elect to experience.
 
@@ -100,13 +106,13 @@ There is an obvious objection: that one would be retreating into a world of one'
 
 Robert Nozick famously posited an 'experience machine' in 'Anarchy, State, and Utopia' (1974). If one could plug into a machine which supplied all the experiences one desired, would one do so? Nozick supposed there were good reasons not to. We value actually doing things, becoming certain kinds of people, and being in contact with a reality beyond the experiences provided.<a href="#source-4" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no4.png' | relative_url }}" alt="Footnote 4" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a>
 
-His objection survives the addition of difficulty and apparent achievement. Someone might value actually being loved regardless of whether the experience of being loved could be reproduced without another conscious person. Making the machine more sophisticated would not, by itself, answer them.
+A more challenging world, with things to achieve, would not dispose of his objection. Someone might want to be loved by another conscious person, however faithfully a machine could reproduce the feeling. Making the machine more sophisticated would not, by itself, answer them.
 
-Chalmers argues that virtual worlds can support real activities and relationships.<a href="#source-4" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no4.png' | relative_url }}" alt="Footnote 4" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> But I find myself drawn to a further question concerning our encounters with other minds.
+Chalmers argues that virtual worlds can support real activities and relationships.<a href="#source-4" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no4.png' | relative_url }}" alt="Footnote 4" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> But I keep returning to the difficulty of knowing another mind.
 
-I have never experienced the interiority of another human being. I have experienced what others have said, their expressions, their behavior towards me, and all the little things which have led me to infer something of their interior lives. I have good reason to believe they are conscious. But their consciousness is not something to which I have direct experiential access.
+I have never experienced the interiority of another human being. I have experienced what others have said, their expressions, their behavior towards me, and all the little things which have led me to infer something of their interior lives. I have good reason to believe they are conscious. I cannot enter into their experience of being them.
 
-Suppose I inhabited a digitally constituted world populated by individuals who were indistinguishable, in my encounters with them, from conscious human beings, but who themselves possessed no subjective consciousness.
+Suppose I inhabited a digital world whose inhabitants I could not distinguish from conscious human beings, although none of them possessed subjective consciousness.
 
 I might spend a hundred years getting to know some of them. We might have extraordinarily interesting conversations, fall out, reconcile, come to understand things we hadn't understood before, and become profoundly important to one another, or rather, profoundly important to me.
 
@@ -122,9 +128,9 @@ My insistence upon the actual, as opposed to the merely apparent, pertains forem
 
 ### The Inviolability of Consciousness
 
-There is, however, a moral presupposition underpinning all of this which substantially changes the nature of the proposition.
+All of this depends upon a moral conviction which I ought to make explicit.
 
-The fact that I have no direct access to another's interiority is irrelevant to its value to the one whose interiority it is. Being mine gives my consciousness a special place in my concerns. It offers no reason to suppose that another's existence matters any less from where they stand.
+My inability to enter another's experience tells me nothing about what that experience is worth to them. Being mine gives my consciousness a special place in my concerns. It offers no reason to suppose that another's existence matters any less from where they stand.
 
 What I would ultimately want of the technological singularity is for it to establish something approximating an inviolable law of the universe: that no center of subjective consciousness should involuntarily cease to exist. This would be an end towards which intelligence continually directed its endeavors, rather than a guarantee that physical limits had somehow disappeared.
 
@@ -142,9 +148,9 @@ There is a further complication. If the inhabitants of our constructed worlds we
 
 Hence the enormous significance of understanding the circumstances under which consciousness arises. What I would want is to populate my worlds with individuals who behaved convincingly whilst ensuring that the conditions for subjective consciousness had not been met.
 
-Bostrom and Shulman have considered the possibility of nonconscious substitutes for digital beings capable of suffering.<a href="#source-5" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no5.png' | relative_url }}" alt="Footnote 5" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> The distinction would have to concern how the characters were constituted, rather than what we called them. If they possessed the very features sustaining my own digital consciousness, I could hardly deny their claims because I had created them for entertainment.
+Bostrom and Shulman have considered the possibility of nonconscious substitutes for digital beings capable of suffering.<a href="#source-5" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no5.png' | relative_url }}" alt="Footnote 5" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> Calling them characters would not settle the matter. What would count is how they were constituted. If they possessed the very features sustaining my own digital consciousness, I could hardly deny their claims because I had created them for entertainment.
 
-Whether equally convincing encounters could be produced without those features remains an assumption. Research into indicators of artificial consciousness offers grounds for assessment, but no definitive means of settling every case.<a href="#source-6" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no6.png' | relative_url }}" alt="Footnote 6" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> I wouldn't want to be cavalier about this. The freedom I envisage depends upon the distinction being reliably established.
+I am assuming, of course, that equally convincing encounters could be produced without those features. Research into indicators of artificial consciousness offers grounds for assessment, but no definitive means of settling every case.<a href="#source-6" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no6.png' | relative_url }}" alt="Footnote 6" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> I wouldn't want to be cavalier about this. Until that distinction could be reliably established, I would not feel entitled to the freedom I have described.
 
 If it were, however, there would be nobody within a nonconscious character having the experience of being harmed. Killing it would extinguish no subjectivity. Whatever obligations remained would concern consequences for actual conscious beings, including those outside the world I inhabited.
 
@@ -156,7 +162,7 @@ Nothing would preclude me from inhabiting worlds alongside other genuine conscio
 
 There is another aspect of a potentially digital existence which I find extraordinary: the possibility of altering the relationship between the passage of time and the duration of one's subjective experience.
 
-If the processes underpinning consciousness can be instantiated computationally, perhaps they could occur at different speeds. Bostrom and Shulman explore this possibility too.<a href="#source-5" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no5.png' | relative_url }}" alt="Footnote 5" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> With sufficient acceleration, one might experience several years in what, from the vantage of an unaugmented biological human, amounted to a few days.
+If the processes underpinning consciousness could run on a computer, perhaps they could also run at different speeds. Bostrom and Shulman explore this possibility too.<a href="#source-5" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no5.png' | relative_url }}" alt="Footnote 5" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a> With sufficient acceleration, one might experience several years in what, from the vantage of an unaugmented biological human, amounted to a few days.
 
 I find it difficult to get my head around the implications.
 
@@ -178,7 +184,7 @@ What would remain of my present identity after such an expanse of subjective tim
 
 Much of what has interested me in psychology and religion concerns our identification with things which are transitory. The Ego becomes attached to a particular conception of itself, and psychological development involves relinquishing aspects of that conception.
 
-The preservation of subjective consciousness needn't entail the preservation of a particular Ego configuration. It would allow for an almost inconceivable degree of psychological and existential development, without the cessation of the one to whom that development was happening.
+The preservation of subjective consciousness needn't entail the preservation of a particular Ego configuration. I could develop in ways I cannot presently imagine, without ceasing to be the one to whom it was all happening.
 
 Perhaps the individual, as we presently conceive of the individual, is still a rather embryonic thing. What we regard as a complete human life might come to be regarded as the first few moments of an altogether more expansive existence.
 
@@ -194,7 +200,7 @@ I don't think this substantially detracts from the aspiration. Nor does the obli
 
 <img src="{{ '/assets/images/asterism2.png' | relative_url }}" alt="Asterism" style="display: block; margin: 20px auto; max-width: 85px; height: auto;">
 
-Which brings me back to what I would want the ultimate orientation of a superintelligence to be.
+Which brings me back to what I would want of a superintelligence.
 
 We envisage an intelligence vastly exceeding our own, capable of bringing about developments we can scarcely conceive of. But intelligence is a means to something. My inclination would be to make the preservation and liberation of subjective consciousness that end.
 
