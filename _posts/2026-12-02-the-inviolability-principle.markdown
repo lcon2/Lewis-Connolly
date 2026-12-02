@@ -21,7 +21,7 @@ image_alt: "A sketchbook rests on the viewer’s lap as a book-lined study opens
 {% include post-lightbox-figure.html
    src=page.og_image
    alt=page.image_alt
-   caption="A utopian dream world inspired by Ernst Mach’s Self-Portrait (1886)."
+   caption="A utopian dream world inspired by Ernst Mach’s ‘Self-Portrait’ (1886)."
    width=page.og_image_width height=page.og_image_height %}
 
 There is something about the prospect of uploading one's consciousness, as it is ordinarily depicted in science fiction, which I find wholly unsatisfactory. Suppose a machine could scan my brain with sufficient precision to reproduce my memories, dispositions, idiosyncrasies, intellectual interests, and everything else which presently constitutes my personality. The digital Lewis that emerges from this process would presumably be quite adamant that he was me. He might even pick up this essay where I left off and finish it in much the same way I would have done.
@@ -41,7 +41,7 @@ Ernst Mach made a rather wonderful self-portrait, which I wrote about some years
 {% include post-lightbox-figure.html
    src="/assets/images/mach-self-portrait-engraving.jpg"
    alt="A reclining figure seen through his own left eye, with his crossed legs, a bookshelf, and a window framed by his brow and nose."
-   caption="Ernst Mach’s Self-Portrait (1886)."
+   caption="Ernst Mach’s ‘Self-Portrait’ (1886)."
    width="1178" height="1335" %}
 
 It is a simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
