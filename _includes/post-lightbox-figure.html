@@ -1,4 +1,4 @@
-<figure style="width: min(88%, 440px); margin: 24px auto; text-align: center;">
+<figure style="width: {{ include.display_width | default: 'min(88%, 440px)' }}; margin: 24px auto; text-align: center;">
   <a href="{{ include.src | relative_url }}" data-post-lightbox-trigger aria-haspopup="dialog"
      data-lightbox-alt="{{ include.alt | escape }}" data-lightbox-caption="{{ include.caption | escape }}"
      style="display: block; border: 0; cursor: zoom-in;">

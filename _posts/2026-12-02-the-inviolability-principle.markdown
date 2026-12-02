@@ -72,6 +72,7 @@ Imagine an increasingly comprehensive archive of one's life, coupled with the co
    src="/assets/images/alford-kitchen-circa-1996.jpg"
    alt="A cream AGA range with a black stovepipe beside wooden kitchen cupboards and a worktop crowded with jars and baking ingredients."
    caption="The kitchen in my childhood home in Alford, Scotland, circa 1996."
+   display_width="min(100%, 760px)"
    width="1515" height="1038" %}
 
 In what sense would it have ceased to exist?
