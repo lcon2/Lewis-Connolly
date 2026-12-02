@@ -11,7 +11,18 @@ categories:
   - Meaning
 description: "Using Ernst Mach's unusual self-portrait as a starting point, this essay reflects on perception, embodiment, and the limits of objectivity. It asks how perspective shapes what we call reality, and how closing one eye can reveal the contingency of our certainties, including those we import into theology, science, and daily life."
 tagline: "Using Ernst Mach's unusual self-portrait as a starting point."
+og_image: /assets/images/mach-self-portrait-engraving.jpg
+og_image_width: 1178
+og_image_height: 1335
+image_alt: "A reclining figure seen through his own left eye, with his crossed legs, a bookshelf, and a window framed by his brow and nose."
 ---
+
+{% include post-lightbox-figure.html
+   src=page.og_image
+   alt=page.image_alt
+   caption="The view through the left eye, after Ernst Mach’s Self-Portrait (1886)."
+   width=page.og_image_width height=page.og_image_height %}
+
 The picture on the front of your order of service is a kind-of ‘self-portrait’ by an Austrian physicist called Ernst Mach. He drew it in 1886. He had the clever idea of drawing the scene before him as he actually perceived it, sitting on his couch and closing his right eye. As such you can see his own body lying before him; you can see the tip of his nose on the right, his brow above, and his bushy moustache below. If you see a photograph of Ernst Mach, he has one of those big Victorian beards. We only see the world through our own eyes. His subjective perception of reality is mediated through that one vantage, that one bushy bearded vantage. Most of the time, when an artist does a self-portrait, they use a mirror, and paint themselves from an imagined vantage of a few feet away. Mach is drawing himself with no mirror, and from a distance of zero, and as such we get this self-portrait with no head.
 
 In the 1930s the young Douglas Harding was working in India. He had trained as an architect in London, but although architecture was his day job he was always far more interested in philosophical questions, in questions of ultimate concern. In Lowestoft he had grown up going to the Plymouth Brethren Church, but in his early 20s, he broke with the church. Like many of us have experienced, he found the notion of that community having all the answers, while all the other communities of the world had it wrong, an absurd state of affairs. He was left with a seeker’s sensibility. While in India all his spare time was devoted to this search for meaning, a desire to understand the nature of the world, and the nature of himself. He thought about his own humanity in these terms: beyond the Universe there is by definition nothing. The Universe is all Space and Time, the grand totality of everything. At this level, humanity is inconceivably insignificant. As we zoom in, we focus in upon one of the one hundred billion galaxies - our galaxy, the Milky Way, consisting of 400 billion stars. Zooming in further, we zoom into one of those stars, the Sun. And locked in the gravitational system of our star are a number of objects. One of those objects is the Earth, and as we zoom down further, we see continents. We see the largest island in what we know as the Atlantic ocean, an island that we know as Britain.

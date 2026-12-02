@@ -10,9 +10,19 @@ categories:
   - Technology
 description: "If a machine could produce another Lewis who remembered every moment of my life, what reason would I have to think I would wake up as him? That question leads from the recovery of lost time and the prospect of inhabitable imagination to what a technological civilization might owe each conscious being."
 tagline: "What would a future of inhabitable worlds owe to each conscious being?"
+og_image: /assets/images/utopian-dream-world.jpg
+og_image_width: 1178
+og_image_height: 1335
+image_alt: "A sketchbook rests on the viewer’s lap as a book-lined study opens onto a city of terraces, waterfalls, and floating islands."
 ---
 
 {::options smart_quotes="apos,apos,quot,quot" /}
+
+{% include post-lightbox-figure.html
+   src=page.og_image
+   alt=page.image_alt
+   caption="A utopian dream world inspired by Ernst Mach’s Self-Portrait (1886)."
+   width=page.og_image_width height=page.og_image_height %}
 
 There is something about the prospect of uploading one's consciousness, as it is ordinarily depicted in science fiction, which I find wholly unsatisfactory. Suppose a machine could scan my brain with sufficient precision to reproduce my memories, dispositions, idiosyncrasies, intellectual interests, and everything else which presently constitutes my personality. The digital Lewis that emerges from this process would presumably be quite adamant that he was me. He might even pick up this essay where I left off and finish it in much the same way I would have done.
 
@@ -27,6 +37,12 @@ And I would want the same for every other conscious individual. This is what I h
 ### The Unbroken Thread
 
 Ernst Mach made a rather wonderful self-portrait, which I wrote about some years ago. It depicts what he could see whilst reclining and looking out through his left eye. There is his body, stretching out before him, the room, the window, and the landscape beyond. The periphery is constituted by the contours of his own face. What is conspicuously absent, of course, is Mach himself, in the sense in which he is the one doing the looking.<a href="#source-1" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no1.png' | relative_url }}" alt="Footnote 1" style="width: 15px; height: 15px; margin: 0; padding: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a>
+
+{% include post-lightbox-figure.html
+   src="/assets/images/mach-self-portrait-engraving.jpg"
+   alt="A reclining figure seen through his own left eye, with his crossed legs, a bookshelf, and a window framed by his brow and nose."
+   caption="The view through the left eye, after Ernst Mach’s Self-Portrait (1886)."
+   width="1178" height="1335" %}
 
 It is a simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
 
