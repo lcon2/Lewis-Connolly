@@ -41,7 +41,7 @@ Ernst Mach made a rather wonderful self-portrait, which I wrote about some years
 {% include post-lightbox-figure.html
    src="/assets/images/mach-self-portrait-engraving.jpg"
    alt="A reclining figure seen through his own left eye, with his crossed legs, a bookshelf, and a window framed by his brow and nose."
-   caption="The view through the left eye, after Ernst Mach’s Self-Portrait (1886)."
+   caption="Ernst Mach’s Self-Portrait (1886)."
    width="1178" height="1335" %}
 
 It is a simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
