@@ -44,7 +44,7 @@ Ernst Mach made a rather wonderful self-portrait, which I wrote about some years
    caption="Ernst Mach’s Self-Portrait (1886)."
    width="1178" height="1335" %}
 
-It is a wonderfully simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
+It is a simple illustration of the peculiar nature of our predicament. I can look down at my hands, catch sight of my reflection in a mirror, attend to the thoughts running through my head, or become conscious of some emotional state I am in. All of these things inform my sense of who I am. But they are also things which I experience, and I find myself intuitively distinguishing between them and the fact of my experiencing them.
 
 Consciousness is rather like a screen upon which the entirety of my world is projected. I can close my eyes and bring to mind the face of somebody I knew twenty years ago. I can picture a room in a house in which I once lived. I can imagine walking through a forest that has never existed. I can then open my eyes and find myself once again in the room in which I am sitting. Throughout this, there is a certain continuity. The contents change, but I have not ceased to be the one experiencing them.
 
