@@ -83,8 +83,8 @@ If my bookseller is a virtual zombie of the kind I have described, then however 
 
 I would want to know which Edinburgh I was entering. My earlier principle gives me no entitlement to guess wrong on the bookseller’s behalf. What I find hopeful in Dainton is the prospect that fidelity to the appearance of another life need not exact from anyone the cost of living it. I can imagine a thousand worlds I should like to wake up in. I would need to forgo them all if I could not be sure that nobody had to wake up bereaved so that I could spend the morning in a bookshop.
 
-<div id="notes" style="text-align: left; overflow-wrap: anywhere;">
-<p>Notes</p>
+<div id="bibliography" style="text-align: left; overflow-wrap: anywhere;">
+<p id="notes">📚 Bibliography</p>
 <ol>
 <li id="source-1">Lewis Connolly, ‘<a href="{{ '/2026/12/02/the-inviolability-principle/' | relative_url }}">The Inviolability Principle</a>’, December 2, 2026.</li>
 <li id="source-2">Barry Dainton, “<a href="https://doi.org/10.1111/j.1533-6077.2008.00152.x">Sensing Change</a>,” Philosophical Issues 18 (2008), 362–65.</li>
