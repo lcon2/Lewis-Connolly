@@ -49,11 +49,11 @@ Presumably the thought already exists in some form, though not necessarily a lin
 
 I’m reminded of the relationship between a river and its riverbed. The water follows the contours of the landscape, though these contours are themselves partly the product of the water having passed through it.
 
-Jung makes use of a similar analogy in ‘Wotan’ (1936), an essay [I wrote about some five years ago]({{ '/2021/12/06/wotan-dormant-in-the-wood/' | relative_url }}):
+Jung makes use of a similar analogy in ‘Wotan’ (1936), an essay [I wrote about some five years ago]({{ '/2021/12/06/wotan-dormant-in-the-wood/' | relative_url }}){:target="_blank" rel="noopener"}:
 
 “Archetypes are like river-beds which dry up when the water deserts them, but which it can find again at any time.”<a href="#source-1" style="display: inline; text-decoration: none; border: none;"><img src="{{ '/assets/images/footnote/no1.png' | relative_url }}" alt="Footnote 1" style="width: 15px; height: 15px; margin: 0; position: relative; top: -7px; vertical-align: middle; display: inline; border: none;"></a>
 
-In [‘The Shapes Beneath Thought’]({{ '/2026/03/24/the-shapes-beneath-thought/' | relative_url }}) I wrote about the distinction between an archetype and an archetypal image. The image of a young man standing outside his parents’ house is sufficiently intelligible to us that we need very little biographical information about him. I could set the same story in ancient Greece.
+In [‘The Shapes Beneath Thought’]({{ '/2026/03/24/the-shapes-beneath-thought/' | relative_url }}){:target="_blank" rel="noopener"} I wrote about the distinction between an archetype and an archetypal image. The image of a young man standing outside his parents’ house is sufficiently intelligible to us that we need very little biographical information about him. I could set the same story in ancient Greece.
 
 What persists across these different iterations of the story?
 
@@ -65,7 +65,7 @@ The distinction between psyche and matter, which Jung himself came to question, 
 
 <img src="{{ '/assets/images/asterism2.png' | relative_url }}" alt="Asterism" style="display: block; margin: 20px auto; max-width: 85px; height: auto;">
 
-The [parable of the Prodigal Son](https://bible.usccb.org/bible/luke/15#50015011) is usually understood to concern the relationship between a father and his wayward son. I’ve come to find the other son considerably more interesting.
+The parable of the Prodigal Son is usually understood to concern the relationship between a father and his wayward son. I’ve come to find the other son considerably more interesting.
 
 There are, in fact, two homecomings in the parable.
 
@@ -89,16 +89,18 @@ It is a rather different undertaking from deciding whether or not he was right.
 
 <img src="{{ '/assets/images/asterism1.png' | relative_url }}" alt="Asterism" style="display: block; margin: 20px auto; max-width: 85px; height: auto;">
 
-Over the past few weeks I’ve been working on a new commercial endeavor, [House of Years](https://houseofyears.com/). The principal product is a ten-year lunar almanac upon which a family’s birthdays and anniversaries are plotted. At its center is a family crest, incorporating a symbol of the family’s choosing.
+Over the past few weeks I’ve been working on a new commercial endeavor, [House of Years](https://houseofyears.com/){:target="_blank" rel="noopener"}. The principal product is a ten-year lunar almanac upon which a family’s birthdays and anniversaries are plotted. At its center is a family crest, incorporating a symbol of the family’s choosing.
 
 Much of my time has been spent going down rabbit holes in search of old illustrations. The animal I’ve adopted for the House of Years logo is, strictly speaking, a hare.
 
 <figure style="width: min(70%, 240px); margin: 24px auto; text-align: center;">
-  <img src="{{ '/assets/images/hare-and-spiral-moon.png' | relative_url }}" alt="A hare running to the right, looking back beneath a gold spiral moon." width="1016" height="548" style="width: 100%; margin: 0; padding: 16px 22px; box-sizing: border-box; background: #f6efe3;">
+  <a href="https://houseofyears.com/" target="_blank" rel="noopener" aria-label="House of Years (opens in a new tab)" style="display: block; border: 0;">
+    <img src="{{ '/assets/images/hare-and-spiral-moon.png' | relative_url }}" alt="A hare running to the right, looking back beneath a gold spiral moon." width="1016" height="548" style="width: 100%; margin: 0; padding: 16px 22px; box-sizing: border-box; background: #f6efe3;">
+  </a>
   <figcaption style="margin-top: 8px; font-size: 0.86em; line-height: 1.4;">The hare and the spiral moon.</figcaption>
 </figure>
 
-He comes from the eighteenth-century English artist James Seymour, whose drawing appears at the top of this article. The spiral above him comes from the seventh-century ‘Book of Durrow’. I found it on [page 169](https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169) of J. Romilly Allen’s ‘Celtic Art in Pagan and Christian Times’. There are quite a few spirals on that page, but I was particularly taken with one in the right-hand roundel.
+He comes from the eighteenth-century English artist James Seymour, whose drawing appears at the top of this article. The spiral above him comes from the seventh-century ‘Book of Durrow’. I found it on [page 169](https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169){:target="_blank" rel="noopener"} of J. Romilly Allen’s ‘Celtic Art in Pagan and Christian Times’. There are quite a few spirals on that page, but I was particularly taken with one in the right-hand roundel.
 
 And why a key?
 
@@ -121,9 +123,9 @@ These eight keys appear in a book on locksmithing by Mathurin Jousse, published 
 
 I could give you a number of reasons why I prefer this particular key, but they occurred to me subsequent to having chosen it. There’s something of the same predicament I described earlier in trying to articulate a thought. I’m conscious that one image is more adequate than another, though I’m less sure of what it is adequate to.
 
-This is one of the things I’ve enjoyed about putting together the [Symbolarium](https://houseofyears.com/pages/the-book-of-symbols). In choosing an image, and subsequently researching its history and its associations, I’m sometimes able to get a little further in understanding the nature of my initial attraction to it.
+This is one of the things I’ve enjoyed about putting together the [Symbolarium](https://houseofyears.com/pages/the-book-of-symbols){:target="_blank" rel="noopener"}. In choosing an image, and subsequently researching its history and its associations, I’m sometimes able to get a little further in understanding the nature of my initial attraction to it.
 
-I’ve associated the [key](https://houseofyears.com/pages/symbols/key) with the last of the Grimms’ fairy tales, [‘The Golden Key’](https://sites.pitt.edu/~dash/grimm200.html).
+I’ve associated the [key](https://houseofyears.com/pages/symbols/key){:target="_blank" rel="noopener"} with the last of the Grimms’ fairy tales, ‘The Golden Key’.
 
 A boy finds a gold key beneath the snow and, supposing there must be a lock somewhere in the vicinity, digs up a small iron chest. He finds the keyhole, inserts the key and turns it once.
 
@@ -141,9 +143,9 @@ We’re never told whether he went in.
 <p id="notes">📚 Bibliography</p>
 <ol>
 <li id="source-1">C. G. Jung, ‘Wotan’ (1936), in <em>Civilization in Transition</em>, <em>Collected Works</em>, vol. 10, trans. R. F. C. Hull, §395.</li>
-<li>James Seymour, <a href="https://commons.wikimedia.org/wiki/File:James_Seymour_-_A_Hare_Running,_with_Ears_Pricked_-_B2001.2.1192_-_Yale_Center_for_British_Art.jpg"><em>A Hare Running, with Ears Pricked</em></a>, Yale Center for British Art, B2001.2.1192.</li>
-<li>Trinity College Dublin, <a href="https://www.tcd.ie/library/exhibitions/directors-choice/durrow/"><em>Book of Durrow</em></a>, MS 57.</li>
-<li>J. Romilly Allen, <a href="https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169"><em>Celtic Art in Pagan and Christian Times</em></a>, p. 169.</li>
-<li>Mathurin Jousse, <a href="https://archive.org/details/lafidelleouvertu00jous/page/n93/mode/1up"><em>La fidelle ouverture de l’art de serrurier</em></a> (La Flèche, 1627), fig. 43, p. 82.</li>
+<li>James Seymour, <a href="https://commons.wikimedia.org/wiki/File:James_Seymour_-_A_Hare_Running,_with_Ears_Pricked_-_B2001.2.1192_-_Yale_Center_for_British_Art.jpg" target="_blank" rel="noopener"><em>A Hare Running, with Ears Pricked</em></a>, Yale Center for British Art, B2001.2.1192.</li>
+<li>Trinity College Dublin, <a href="https://www.tcd.ie/library/exhibitions/directors-choice/durrow/" target="_blank" rel="noopener"><em>Book of Durrow</em></a>, MS 57.</li>
+<li>J. Romilly Allen, <a href="https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169" target="_blank" rel="noopener"><em>Celtic Art in Pagan and Christian Times</em></a>, p. 169.</li>
+<li>Mathurin Jousse, <a href="https://archive.org/details/lafidelleouvertu00jous/page/n93/mode/1up" target="_blank" rel="noopener"><em>La fidelle ouverture de l’art de serrurier</em></a> (La Flèche, 1627), fig. 43, p. 82.</li>
 </ol>
 </div>
