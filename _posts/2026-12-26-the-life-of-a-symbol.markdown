@@ -100,7 +100,7 @@ Much of my time has been spent going down rabbit holes in search of old illustra
   <figcaption style="margin-top: 8px; font-size: 0.86em; line-height: 1.4;">The hare and the spiral moon.</figcaption>
 </figure>
 
-He comes from the eighteenth-century English artist James Seymour, whose drawing appears at the top of this article. The spiral above him comes from the seventh-century ‘Book of Durrow’. I found it on [page 169](https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169){:target="_blank" rel="noopener"} of J. Romilly Allen’s ‘Celtic Art in Pagan and Christian Times’. There are quite a few spirals on that page, but I was particularly taken with one in the right-hand roundel.
+He comes from the eighteenth-century English artist James Seymour, whose drawing appears at the top of this article. The spiral above him comes from the seventh-century ‘Book of Durrow’. I found it on [page 169](https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169){:target="_blank" rel="noopener"} of J. Romilly Allen’s ‘Celtic Art in Pagan and Christian Times’. There are quite a few spirals on that page.
 
 And why a key?
 
@@ -121,7 +121,7 @@ And why a key?
 
 These eight keys appear in a book on locksmithing by Mathurin Jousse, published in 1627. I chose the one at the bottom left. Incidentally, the star was already there. Somebody in seventeenth-century France evidently thought there was some merit in ornamenting the bit of a key that goes inside the lock.
 
-I could give you a number of reasons why I prefer this particular key, but they occurred to me subsequent to having chosen it. There’s something of the same predicament I described earlier in trying to articulate a thought. I’m conscious that one image is more adequate than another, though I’m less sure of what it is adequate to.
+Why this one? An angelic quality perhaps, or cosmic, but these rationales occurred to me after having chosen it. There’s something of the same predicament I described earlier in trying to articulate a thought. I’m conscious that one image is more adequate than another, though I’m less sure of what it is adequate to.
 
 This is one of the things I’ve enjoyed about putting together the [Symbolarium](https://houseofyears.com/pages/the-book-of-symbols){:target="_blank" rel="noopener"}. In choosing an image, and subsequently researching its history and its associations, I’m sometimes able to get a little further in understanding the nature of my initial attraction to it.
 
