@@ -25,7 +25,7 @@ image_alt: "James Seymour’s brown ink drawing of a hare looking back in mid-le
    display_width="min(100%, 620px)"
    width=page.og_image_width height=page.og_image_height %}
 
-At what age, now that you’ve left home, do you return, and knock on your parents’ front door?
+At what age, now that you’ve left home, do you return and knock on your parents’ front door?
 
 Let’s imagine a man in his thirties who still has a key to his parents’ house. He’s had keys ever since he can remember. One Christmas, for whatever reason, he decides to knock. His father opens the door and says, with some irritation, “What are you knocking for?”
 
@@ -121,7 +121,7 @@ And why a key?
 
 These eight keys appear in a book on locksmithing by Mathurin Jousse, published in 1627. I chose the one at the bottom left. Incidentally, the star was already there. Somebody in seventeenth-century France evidently thought there was some merit in ornamenting the bit of a key that goes inside the lock.
 
-Why this one? An angelic quality perhaps, or cosmic, but these rationales occurred to me after having chosen it. There’s something of the same predicament I described earlier in trying to articulate a thought. I’m conscious that one image is more adequate than another, though I’m less sure of what it is adequate to.
+Why this one? Something angelic about it, perhaps, or something cosmic. But these associations occurred to me after I’d chosen it. There’s something of the same predicament I described earlier in trying to articulate a thought. I’m conscious that one image is more adequate than another, though I’m less sure of what it is adequate to.
 
 This is one of the things I’ve enjoyed about putting together the [Symbolarium](https://houseofyears.com/pages/the-book-of-symbols){:target="_blank" rel="noopener"}. In choosing an image, and subsequently researching its history and its associations, I’m sometimes able to get a little further in understanding the nature of my initial attraction to it.
 
@@ -137,15 +137,13 @@ At the end of Luke’s parable, the elder brother is still standing outside the 
 
 We’re never told whether he went in.
 
----
-
 <div id="bibliography" style="text-align: left; overflow-wrap: anywhere;">
 <p id="notes">📚 Bibliography</p>
 <ol>
-<li id="source-1">C. G. Jung, ‘Wotan’ (1936), in <em>Civilization in Transition</em>, <em>Collected Works</em>, vol. 10, trans. R. F. C. Hull, §395.</li>
-<li>James Seymour, <a href="https://commons.wikimedia.org/wiki/File:James_Seymour_-_A_Hare_Running,_with_Ears_Pricked_-_B2001.2.1192_-_Yale_Center_for_British_Art.jpg" target="_blank" rel="noopener"><em>A Hare Running, with Ears Pricked</em></a>, Yale Center for British Art, B2001.2.1192.</li>
-<li>Trinity College Dublin, <a href="https://www.tcd.ie/library/exhibitions/directors-choice/durrow/" target="_blank" rel="noopener"><em>Book of Durrow</em></a>, MS 57.</li>
-<li>J. Romilly Allen, <a href="https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169" target="_blank" rel="noopener"><em>Celtic Art in Pagan and Christian Times</em></a>, p. 169.</li>
-<li>Mathurin Jousse, <a href="https://archive.org/details/lafidelleouvertu00jous/page/n93/mode/1up" target="_blank" rel="noopener"><em>La fidelle ouverture de l’art de serrurier</em></a> (La Flèche, 1627), fig. 43, p. 82.</li>
+<li id="source-1">C. G. Jung, ‘Wotan’ (1936), in Civilization in Transition, Collected Works, vol. 10, trans. R. F. C. Hull, §395.</li>
+<li id="source-2">James Seymour, ‘<a href="https://commons.wikimedia.org/wiki/File:James_Seymour_-_A_Hare_Running,_with_Ears_Pricked_-_B2001.2.1192_-_Yale_Center_for_British_Art.jpg" target="_blank" rel="noopener">A Hare Running, with Ears Pricked</a>’, Yale Center for British Art, B2001.2.1192.</li>
+<li id="source-3">Trinity College Dublin, ‘<a href="https://www.tcd.ie/library/exhibitions/directors-choice/durrow/" target="_blank" rel="noopener">Book of Durrow</a>’, MS 57.</li>
+<li id="source-4">J. Romilly Allen, ‘<a href="https://www.gutenberg.org/files/76733/76733-h/76733-h.htm#I_169" target="_blank" rel="noopener">Celtic Art in Pagan and Christian Times</a>’, p. 169.</li>
+<li id="source-5">Mathurin Jousse, ‘<a href="https://archive.org/details/lafidelleouvertu00jous/page/n93/mode/1up" target="_blank" rel="noopener">La fidelle ouverture de l’art de serrurier</a>’ (La Flèche, 1627), fig. 43, p. 82.</li>
 </ol>
 </div>
